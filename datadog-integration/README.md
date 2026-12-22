@@ -23,7 +23,7 @@ Another is that we substitute the implicit role created by SAM for an explicitly
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | ~> 1.13 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0 |
-| <a name="requirement_datadog"></a> [datadog](#requirement\_datadog) | ~> 3.61 |
+| <a name="requirement_datadog"></a> [datadog](#requirement\_datadog) | >= 3.61, < 5 |
 | <a name="requirement_random"></a> [random](#requirement\_random) | ~> 3 |
 
 ## Providers
